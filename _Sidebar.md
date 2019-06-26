@@ -1,34 +1,48 @@
 # Milestone Documentation:  
 
 ### 1 - Planning & Design 
-<a href="https://github.com/Kount/Kount.github.io/wiki/RIS-Overview"><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Overview</strong></a><br> 
-<a href="https://github.com/Kount/kount-ris-java-sdk/wiki"><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;JAVA RIS Wiki</strong></a><br>
-<a href="https://github.com/Kount/kount-ris-dotnet-sdk/wiki"><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;.NET RIS Wiki</strong></a><br>
-<a href="https://github.com/Kount/kount-ris-php-sdk/wiki"><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PHP RIS Wiki</strong></a><br>
-<a href="https://github.com/Kount/kount-ris-python-sdk/wiki"><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Python RIS Wiki</strong></a><br>
-<a href="https://github.com/Kount/ris-clients/tree/master/Ruby"><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;RUBY RIS Readme.md</strong></a><br>
-
+<a href="https://www.kount.com/about">Kount company overview</a><br /> 
+<a href="https://github.com/Kount/kount-ris-java-sdk/wiki">Kount implementation overview</a><br />
+<a href="https://github.com/Kount/kount-ris-dotnet-sdk/wiki">Required capabilities / Use cases</a><br />
+<a href="https://github.com/Kount/kount-ris-php-sdk/wiki">Evaluate workflows (pre vs. post)</a><br />
+<a href="https://github.com/Kount/kount-ris-python-sdk/wiki">Design data integration (mapping)</a><br />
+<a href="https://github.com/Kount/ris-clients/tree/master/Ruby">High-level implementation plan</a><br />
+Kount integration maturity model<br />
+Sandbox credentials<br />
+Integration FAQs<br />
 
 ### 2 - Real-Time Integration
-<a href="https://github.com/Kount/Kount.github.io/wiki/Kount-Access-Overview,-Integration-&-API-Endpoints"><strong>Overview, Integration & API Endpoints</strong></a><br>
-<a href="https://github.com/Kount/Kount.github.io/wiki/Data-Collector"><strong>Data Collection</strong></a><br>
+<strong>Data Collector (DC)</strong><br />
+<a href="https://github.com/Kount/Kount.github.io/wiki/Kount-Access-Overview,-Integration-&-API-Endpoints">DC SDKs</a><br />
+<a href="https://github.com/Kount/Kount.github.io/wiki/Data-Collector">DC Web (sample)</a><br />
+DC Mobile<br />
+DC sample<br />
+DC FAQs<br />
+
+<strong>Risk Inquiry Service (RIS)</strong><br />
+RIS SDKs<br />
+Data dictionary<br />
+Required<br />
+Optional<br />
+UDF/Custom<br />
+RIS FAQs<br />
 
 
 ### 3 - Restful APIs
-<a href="https://github.com/Kount/Kount.github.io/wiki/Kount-Central-Overview">
-<strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Overview</strong></a><br>
-<a href="https://github.com/Kount/Kount.github.io/wiki/Kount-Central-and-RIS">
-<strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kount Central and RIS</strong></a><br>
-<a href="https://github.com/Kount/Kount.github.io/wiki/Kount-Central-API-Keys">
-<strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;API Keys</strong></a><br>
-<a href="https://github.com/Kount/Kount.github.io/wiki/Kount-Central-API-JSON-Data-Structures">
-<strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;JSON Data Structures</strong></a><br>
-<a href="https://github.com/Kount/Kount.github.io/wiki/Kount-Central-Thresholds">
-<strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kount Central Thresholds</strong></a><br>
-<a href="https://github.com/Kount/Kount.github.io/wiki/Kount-Central-Fraud-Manager-Implementation-(Mode-J)".
-<strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fraud Manager Implementation</strong></a><br>
-<a href="https://github.com/Kount/Kount.github.io/wiki/Kount-Central-Glossary-of-Terms">
-<strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Glossary of Terms</strong></a><br>
+<strong>API Endpoint</strong><br />
+Order/event update<br />
+Send chargeback info<br />
+Send refund info<br />
+Logging<br />
+Exception handling<br />
+API FAQs<br />
+
+<strong>Event Notification System (ENS)</strong><br />
+Create HTTPS listener<br />
+Create event handlers<br />
+Logging<br />
+Exception handling<br />
+ENS FAQs<br />
 
 ### 4 - Testing / Client Training
 

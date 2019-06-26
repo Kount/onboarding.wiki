@@ -15,7 +15,7 @@ Integration FAQs<br />
 <strong>Data Collector (DC)</strong><br />
 DC SDKs<br />
 DC Web (sample)<br />
-DC Mobile<br />
+[DC Mobile](Data-Collector-Mobile)<br />
 DC sample<br />
 [DC FAQs](data-collector-faq)<br />
 

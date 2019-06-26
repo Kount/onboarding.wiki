@@ -1,4 +1,4 @@
-# Milestone Documentation:  
+# [Milestone Documentation](https://github.com/Kount/onboarding/wiki):  
 
 ### 1 - Planning & Design 
 <a href="https://www.kount.com/about">Kount company overview</a><br /> 

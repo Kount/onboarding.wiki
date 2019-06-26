@@ -1,6 +1,6 @@
-# Documentation:  
+# Milestone Documentation:  
 
-### Milestone 1 - Planning & Design 
+### 1 - Planning & Design 
 <a href="https://github.com/Kount/Kount.github.io/wiki/RIS-Overview"><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Overview</strong></a><br> 
 <a href="https://github.com/Kount/kount-ris-java-sdk/wiki"><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;JAVA RIS Wiki</strong></a><br>
 <a href="https://github.com/Kount/kount-ris-dotnet-sdk/wiki"><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;.NET RIS Wiki</strong></a><br>
@@ -9,15 +9,12 @@
 <a href="https://github.com/Kount/ris-clients/tree/master/Ruby"><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;RUBY RIS Readme.md</strong></a><br>
 
 
-### Milestone 2 - Real-Time Integration
+### 2 - Real-Time Integration
 <a href="https://github.com/Kount/Kount.github.io/wiki/Kount-Access-Overview,-Integration-&-API-Endpoints"><strong>Overview, Integration & API Endpoints</strong></a><br>
 <a href="https://github.com/Kount/Kount.github.io/wiki/Data-Collector"><strong>Data Collection</strong></a><br>
 
-<!--This page needs to be updated then it can be back in the sidebar menu.
-<a href="https://github.com/Kount/Kount.github.io/wiki/Kount-Access-Content-Security-Policy"><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Content Security Policy (CSP)</strong></a><br>
--->
 
-### Milestone 3 - Restful APIs
+### 3 - Restful APIs
 <a href="https://github.com/Kount/Kount.github.io/wiki/Kount-Central-Overview">
 <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Overview</strong></a><br>
 <a href="https://github.com/Kount/Kount.github.io/wiki/Kount-Central-and-RIS">
@@ -33,9 +30,9 @@
 <a href="https://github.com/Kount/Kount.github.io/wiki/Kount-Central-Glossary-of-Terms">
 <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Glossary of Terms</strong></a><br>
 
-### Milestone 4 - Testing / Client Training
+### 4 - Testing / Client Training
 
-### Milestone 5 - Certification / Application Configuration
+### 5 - Certification / Application Configuration
 
 # Helpful Links
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Kount Github Home Page](http://kount.github.io)  

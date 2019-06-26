@@ -42,7 +42,7 @@ Verify that the Merchant ID is the correct ID supplied by Kount.<br />
 <strong>Q: How do I know the Data Collection process is Successful?</strong><br />
 Determine if the process was successful by using Developer Tools within Chrome or Firefox:
 
-IMAGE
+![](dc faq image 1.png)
 
 A successful data collection will be represented by multiple GET/POST requests, including one in which the file, “fin,” indicates the data collection process is complete.
 

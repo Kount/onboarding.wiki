@@ -17,7 +17,7 @@ DC SDKs<br />
 DC Web (sample)<br />
 DC Mobile<br />
 DC sample<br />
-[DC FAQs](data-collector-faqs)<br />
+[DC FAQs](data-collector-faq)<br />
 
 <strong>Risk Inquiry Service (RIS)</strong><br />
 RIS SDKs<br />

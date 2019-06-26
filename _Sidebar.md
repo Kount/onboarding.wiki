@@ -25,7 +25,7 @@ Data dictionary<br />
 Required<br />
 Optional<br />
 UDF/Custom<br />
-RIS FAQs<br />
+[RIS FAQs](Risk-Inquiry-Service-FAQ)<br />
 
 
 ### 3 - Restful APIs

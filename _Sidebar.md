@@ -31,7 +31,7 @@ UDF/Custom<br />
 ### 3 - Restful APIs
 <strong>API Endpoint</strong><br />
 Order/event update<br />
-Send chargeback info<br />
+[Send chargeback info](API-Endpoints---Send-Chargeback-Info)<br />
 Send refund info<br />
 Logging<br />
 Exception handling<br />

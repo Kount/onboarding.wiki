@@ -45,5 +45,46 @@ Exception handling<br />
 ENS FAQs<br />
 
 ### 4 - Testing / Client Training
+<strong>Data Collector (DC)</strong><br />
+Sample test plan<br />
+
+<strong>Risk Inquiry Service (RIS)</strong><br />
+Sample test plan<br />
+
+<strong>Agent Web Console (AWC) Overview</strong><br />
+Operations dashboard<br />
+Suspect order<br />
+VIP lists<br />
+Policies/rules<br />
+Data Mart<br />
+AWC FAQs
 
 ### 5 - Certification / Application Configuration
+<strong>Request certification</strong><br />
+Guide<br />
+Certification FAQs<br />
+
+<strong>Workflow</strong><br />
+Suspect orders<br />
+Settings<br />
+Auto agent<br />
+Queue assigner<br />
+
+<strong>Reports</strong><br />
+Data Mart<br />
+Orders<br />
+Workflow<br />
+Security audit<br />
+Ad hoc report<br />
+
+<strong>Fraud Control</strong><br />
+Rules management<br />
+VIP lists<br />
+Websites<br />
+User-defined fields<br />
+Persona exclusions<br />
+
+<strong>Admin</strong><br />
+Users and groups<br />
+Password policy<br />
+API keys

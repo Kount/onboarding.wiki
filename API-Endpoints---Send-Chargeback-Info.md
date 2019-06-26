@@ -1,0 +1,1 @@
+Follow this <a href="https://api.kount.net/rpc/v1/orders/rfcb.html" target="_blank">link</a> for documentation on API Order/Refund Chargeback Status.

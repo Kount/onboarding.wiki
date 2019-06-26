@@ -33,12 +33,3 @@
 ### 4 - Testing / Client Training
 
 ### 5 - Certification / Application Configuration
-
-# Helpful Links
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Kount Github Home Page](http://kount.github.io)  
-<br>
-[RIS Java SDK](http://kount.github.io/ris-sdk/java.html)<br>
-[RIS .NET SDK](http://kount.github.io/ris-sdk/dotnet.html)<br>
-[RIS PHP SDK](http://kount.github.io/ris-sdk/php.html)<br>
-[RIS Python SDK](http://kount.github.io/ris-sdk/python.html)<br>
-[RIS Ruby Gem](https://github.com/Kount/ris-clients/tree/master/Ruby)<br> 

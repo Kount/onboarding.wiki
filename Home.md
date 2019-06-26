@@ -1,8 +1,14 @@
 ![](https://github.com/Kount/Kount.github.io/blob/master/img/logo2.png)
 
-Welcome to the Kount SDK Documentation Home
+### Welcome to the Kount Onboarding Resource Center
 
-This wiki provides documentation and instruction on integrating several Kount products into your own using our SDKs.
+This wiki will guide you through the Kount onboarding process, navigating the five milestones you'll reach before going live. These five milestones are:
+
+1. Planning & Design
+2. Real-Time Integration
+3. Restful APIs
+4. Testing / Client Training
+5. Certification / Application Configuration
 
 ## Kount Products
 

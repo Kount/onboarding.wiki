@@ -5,6 +5,5 @@
 - Verify
 
 <p>&nbsp;</p>
-<p>&nbsp;</p>
 
 ### NEXT: <a href="Implement-Device-Data-Collector">Step 2 - Implement Device Data Collector</a>

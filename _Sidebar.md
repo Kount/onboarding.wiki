@@ -33,7 +33,7 @@ Common error codes<br />
 Capture/verify RIS response<br />
 FAQs
 
-### 4 - [Implement Restful API](Implement Restful API)
+### 4 - [Implement Restful API](Implement-Restful-API)
 Event notification webhook<br />
 RIS API endpoints<br />
 Kount Maturity Model<br />

@@ -3,7 +3,7 @@ The Kount Data Collector is designed to run in the background while a web page l
 
 ![Kount Data Collector Diagram](https://github.com/Kount/onboarding/blob/master/data%20collector%20diagram.png)
 
-> The Inquiry Services (for Kount Complete or Kount Access) are designed to be used in conjunction with the Data Collection process. The Data Collection process is passive and provides no information back to a Merchant (Client). There is optional "callback" code that can alert a Merchant (Client) when the Data Collection has finished.
+> The Inquiry Services (for Kount Complete or Kount Access) are designed to be used in conjunction with the Data Collection process. The Data Collection process is passive and provides no information back to a Merchant (Client). There is optional "callback" code that alerts a Merchant (Client) when the Data Collection has finished.
 
 ### Session ID Discussion
 The Session ID is the unique identifier for the collection event and is specific to the user’s request. You will use the Session ID for subsequent calls to the Inquiry Service.
@@ -24,8 +24,9 @@ The Session ID is the unique identifier for the collection event and is specific
 The implementation of the Data Collector is different for native Mobile Apps. Kount has native Mobile SDKs for both iOS and Android. These SDKs can be used with all current Kount products. The native Mobile SDKs collect more data and increase the reliability of the Device ID across the life of a device. Choose the links below for more information.
 * [Android Mobile SDK](http://kount.github.io/mobile-client/android.html): A java jar file is provided for native Android applications.
 * [iOS Mobile SDK](http://kount.github.io/mobile-client/ios.html) 
+
 ### Web Clients or Browser
-The Data Collector runs on a client’s browser and collects a variety of information that helps uniquely identify the device. Add the <script> tag to the web page where you want to trigger the Data Collection. The variables are found in the above table. Below is sample code. 
+The Data Collector runs on a client’s browser and collects a variety of information that helps uniquely identify the device. Add the <script> tag to the web page where you want to trigger the Data Collection. The variables are found in the above table. (Code example below.) 
 
 High Level Integration Steps
 1. Update the Content Security Policy to the header of the page.
@@ -51,7 +52,7 @@ Available methods in the ka.ClientSDK object
 Code Example:
 This code collects device information on page load and includes an optional code example that will fire an alert when the process reaches the collect-begin and collect-end hooks.
 
-It is recommended that the Data Collector code exist at the top of the page load so it has adequate time to run before a user finishes their interaction with the webpage.
+> It is recommended that the Data Collector code exist at the top of the page load so it has adequate time to run before a user finishes their interaction with the web page.
 
 ```html
 <html>
@@ -62,10 +63,10 @@ It is recommended that the Data Collector code exist at the top of the page load
 connect-src 'self' 'unsafe-eval' 'unsafe-inline' https://DATA_COLLECTOR_URL; script-src 'unsafe-eval'
 'unsafe-inline' https://DATA_COLLECTOR_URL; child-src https://DATA_COLLECTOR_URL"> 
 
-    <!--Get the Collector SDK.  In the example, `DATA_COLLECTOR_URL`, `m=123456`
-        and `s=abcdefg12345abababab123456789012` are placeholder values.  Both 
+    <!--Get the Collector SDK. In the example, `DATA_COLLECTOR_URL`, `m=123456`
+        and `s=abcdefg12345abababab123456789012` are placeholder values. Both 
         DATA_COLLECTOR_URL and the "m" values will be supplied by your Kount Client 
-        Success Manager.  The "s" value will be the dynamic session of your customer 
+        Success Manager. The "s" value will be the dynamic session of your customer 
         and should be a variable representing the customer's current session ID -->  
 
     <script type='text/javascript' src='https://DATA_COLLECTOR_URL/collect/sdk?
@@ -74,7 +75,7 @@ connect-src 'self' 'unsafe-eval' 'unsafe-inline' https://DATA_COLLECTOR_URL; scr
 
     <!--The following script starts the ClientSDK for the collection. 
         OPTIONAL elements are the callbacks for when the collection starts and
-        when the collection ends.  These callbacks can be useful if a business
+        when the collection ends. These callbacks can be useful if a business
         wants to be sure that the collection has completed before asking for a
         risk evaluation (or to know that a risk evaluation is being made with or
         without a complete set of information) -->

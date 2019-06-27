@@ -10,6 +10,5 @@
 - FAQs
 
 <p>&nbsp;</p>
-<p>&nbsp;</p>
 
 ### NEXT: <a href="Certification">Step 5 - Certification</a>

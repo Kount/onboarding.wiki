@@ -6,7 +6,7 @@ This wiki will guide you through the Kount onboarding process, navigating the fi
 
 1. Request Access to Kount Environment
 2. Implement Device Data Collector
-3. Learn Risk Inquiry Service - Tech Spec
+3. Learn Risk Inquiry Service
 4. Implement Restful API
 5. Gain Certification
 

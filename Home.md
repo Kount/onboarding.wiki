@@ -42,4 +42,4 @@ The test environment will continue to be available for testing purposes but shou
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-## NEXT: <a href="Request-Access-to-Kount-Environment">Step 1 - Request Access to Kount Environment</a>
+### NEXT: <a href="Request-Access-to-Kount-Environment">Step 1 - Request Access to Kount Environment</a>

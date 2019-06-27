@@ -1,6 +1,6 @@
 # [Onboarding Overview](https://github.com/Kount/onboarding/wiki):  
 
-### Kount Overview
+### [Kount Overview](https://github.com/Kount/onboarding/wiki)
 
 ### 1 - [Request Access to Kount Environment](Request-Access-to-Kount-Environment)
 Welcome email<br />

@@ -18,7 +18,7 @@ Kount Maturity Model<br />
 Verify<br />
 FAQs<br />
 
-### 3 - Risk Inquiry Service
+### 3 - [Risk Inquiry Service](Risk-Inquiry-Service)
 <strong>Data</strong><br />
 &nbsp;&nbsp;&nbsp;&nbsp;Required data<br />
 &nbsp;&nbsp;&nbsp;&nbsp;Optional data<br />
@@ -33,12 +33,12 @@ Common error codes<br />
 Capture/verify RIS response<br />
 FAQs
 
-### 4 - Implement Restful API
+### 4 - [Implement Restful API](Implement Restful API)
 Event notification webhook<br />
 RIS API endpoints<br />
 Kount Maturity Model<br />
 FAQs
 
-### 5 - Certification
+### 5 - [Certification](Certification)
 Request production certification<br />
 Kount Maturity Model

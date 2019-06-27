@@ -39,4 +39,6 @@ Upon certifying that the correct data is being passed for both the Data Collecto
 
 The test environment will continue to be available for testing purposes but should not be used for production traffic. Typically, Kount has quarterly releases with new or enhanced features that are backward compatible. These new features will also be available in the test environment.
 
+<p>&nbsp;</p>
+<p>&nbsp;</p>
 NEXT: Step 1 - Request Access to Kount Environment

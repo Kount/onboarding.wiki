@@ -17,6 +17,8 @@ The Data Collector gathers information from a customer’s device by redirecting
 
 To create a fraud score, the Risk Inquiry Service evaluates the data provided by the Data Collector and the order-form data submitted from the merchant. Merchant specified rules are also assessed for each transaction during this evaluation process. Once an order has been evaluated, a response string of key value pairs is returned to the merchant including a score, device fingerprint, and an automated response code. Upon receipt of this response data the merchant can disposition orders based upon specified rules.
 
+<br />
+
 ### Kount Environments
 Kount has separate environments for test and production. Initial integration for both the Data Collector and Risk Inquiry Service will take place in the test environment. A boarding document containing required test environment information will be sent to the merchant.
 

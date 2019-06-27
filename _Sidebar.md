@@ -9,7 +9,7 @@ Form<br />
 &nbsp;&nbsp;&nbsp;&nbsp;Dropdown for client vertical<br />
 Verify
 
-### 2 - Implement Device Data Collector
+### 2 - [Implement Device Data Collector](Implement-Device-Data-Collector)
 Web<br />
 Mobile SDKs<br />
 &nbsp;&nbsp;&nbsp;&nbsp;iOS<br />

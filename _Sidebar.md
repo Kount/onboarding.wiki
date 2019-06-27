@@ -2,14 +2,14 @@
 
 ### [Kount Overview](https://github.com/Kount/onboarding/wiki)
 
-### 1 - [Request Access to Kount Environment](Request-Access-to-Kount-Environment)
+<strong>1 - [Request Access to Kount Environment](Request-Access-to-Kount-Environment)</strong><br />
 Welcome email<br />
 Form<br />
 &nbsp;&nbsp;&nbsp;&nbsp;Email address of admin<br />
 &nbsp;&nbsp;&nbsp;&nbsp;Dropdown for client vertical<br />
 Verify
 
-### 2 - [Implement Device Data Collector](Implement-Device-Data-Collector)
+<strong>2 - [Implement Device Data Collector](Implement-Device-Data-Collector)</strong><br />
 Web<br />
 Mobile SDKs<br />
 &nbsp;&nbsp;&nbsp;&nbsp;iOS<br />
@@ -18,7 +18,7 @@ Kount Maturity Model<br />
 Verify<br />
 FAQs<br />
 
-### 3 - [Risk Inquiry Service](Risk-Inquiry-Service)
+<strong>3 - [Risk Inquiry Service](Risk-Inquiry-Service)</strong><br />
 <strong>Data</strong><br />
 &nbsp;&nbsp;&nbsp;&nbsp;Required data<br />
 &nbsp;&nbsp;&nbsp;&nbsp;Optional data<br />
@@ -33,12 +33,12 @@ Common error codes<br />
 Capture/verify RIS response<br />
 FAQs
 
-### 4 - [Implement Restful API](Implement-Restful-API)
+<strong>4 - [Implement Restful API](Implement-Restful-API)</strong><br />
 Event notification webhook<br />
 RIS API endpoints<br />
 Kount Maturity Model<br />
 FAQs
 
-### 5 - [Certification](Certification)
+<strong>5 - [Certification](Certification)</strong><br />
 Request production certification<br />
 Kount Maturity Model

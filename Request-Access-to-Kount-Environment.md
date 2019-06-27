@@ -1,0 +1,5 @@
+- Welcome email
+- Form
+  - Email address of admin
+  - Dropdown for client vertical
+- Verify

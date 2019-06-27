@@ -1,6 +1,8 @@
 ### Data Collection
 The Kount Data Collector is designed to run in the background while a web page loads in a client browser, or while in a mobile application (iOS or Android).
 
+![Kount Data Collector Diagram](https://github.com/Kount/onboarding/blob/master/data%20collector%20diagram.png)
+
 > The Inquiry Services (for Kount Complete or Kount Access) are designed to be used in conjunction with the Data Collection process. The Data Collection process is passive and provides no information back to a Merchant (Client). There is optional "callback" code that can alert a Merchant (Client) when the Data Collection has finished.
 
 ### Session ID Discussion

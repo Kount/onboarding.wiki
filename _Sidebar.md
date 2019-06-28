@@ -14,7 +14,7 @@ Web<br />
 Mobile SDKs<br />
 &nbsp;&nbsp;&nbsp;&nbsp;iOS<br />
 &nbsp;&nbsp;&nbsp;&nbsp;Android<br />
-Kount Maturity Model<br />
+[Kount Maturity Model](Integration-Maturity-Model)<br />
 Verify<br />
 [FAQs](Data-Collector-FAQs)<br />
 

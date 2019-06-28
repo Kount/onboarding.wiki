@@ -20,8 +20,8 @@ FAQs<br />
 
 <strong>3 - [Risk Inquiry Service](Risk-Inquiry-Service)</strong><br />
 <strong>Data</strong><br />
-&nbsp;&nbsp;&nbsp;&nbsp;Required data<br />
-&nbsp;&nbsp;&nbsp;&nbsp;Optional data<br />
+&nbsp;&nbsp;&nbsp;&nbsp;[Required data](Risk-Inquiry-Service)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;[Optional data](Risk-Inquiry-Service---Optional-Keys)<br />
 &nbsp;&nbsp;&nbsp;&nbsp;[Custom data - up to 500 fields](Risk-Inquiry-Service---User-Defined-Fields)<br />
 Data dictionary<br />
 <strong>SDKs</strong><br />

@@ -16,7 +16,7 @@ Mobile SDKs<br />
 &nbsp;&nbsp;&nbsp;&nbsp;Android<br />
 Kount Maturity Model<br />
 Verify<br />
-FAQs<br />
+[FAQs](Data-Collector-FAQs)<br />
 
 <strong>3 - [Risk Inquiry Service](Risk-Inquiry-Service)</strong><br />
 <strong>Data</strong><br />

@@ -218,3 +218,7 @@
 <td>Merchant</td>
 </tr>
 </table>
+
+<p>&nbsp;</p>
+
+### NEXT: <a href="Risk-Inquiry-Service---User-Defined-Fields">RIS - User Defined Fields</a>

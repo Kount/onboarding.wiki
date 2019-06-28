@@ -243,6 +243,27 @@
     </tr>
    </table>
 
+<p>&nbsp;</p>
+
+## Kount Central Merchants Only (Payment Processors)
+
+<table>
+ <tr valign="bottom">
+  <td>RIS Required Inquiry Key</td>
+  <td>Description</td>
+  <td>Max Field Length</td>
+  <td>Source</td>
+  <td>Required</td>
+ </tr>
+ <tr valign="top">
+  <td>CUSTOMER_ID</td>
+  <td>A unique ID assigned to a Gateway Customer when the customer is created by a Payment Processor.</td>
+  <td>32 (string)</td>
+  <td>Merchant</td>
+  <td>MODE=J<br />MODE=W</td>
+ </tr>
+</table>
+
 - Data
   - Required data
   - Optional data

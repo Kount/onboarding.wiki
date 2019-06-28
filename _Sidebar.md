@@ -22,7 +22,7 @@ FAQs<br />
 <strong>Data</strong><br />
 &nbsp;&nbsp;&nbsp;&nbsp;Required data<br />
 &nbsp;&nbsp;&nbsp;&nbsp;Optional data<br />
-&nbsp;&nbsp;&nbsp;&nbsp;Optional data - up to 500 fields<br />
+&nbsp;&nbsp;&nbsp;&nbsp;Custom data - up to 500 fields<br />
 Data dictionary<br />
 <strong>SDKs</strong><br />
 &nbsp;&nbsp;&nbsp;&nbsp;Java<br />

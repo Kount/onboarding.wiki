@@ -249,11 +249,11 @@
 
 <table>
  <tr valign="bottom">
-  <td>RIS Required Inquiry Key</td>
-  <td>Description</td>
-  <td>Max Field Length</td>
-  <td>Source</td>
-  <td>Required</td>
+  <td><strong>RIS Required Inquiry Key</strong></td>
+  <td><strong>Description</strong></td>
+  <td><strong>Max Field Length</strong></td>
+  <td><strong>Source</strong></td>
+  <td><strong>Required</strong></td>
  </tr>
  <tr valign="top">
   <td>CUSTOMER_ID</td>

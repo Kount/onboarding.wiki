@@ -48,3 +48,7 @@ Determine if the process was successful by using Developer Tools within Chrome o
 A successful data collection will be represented by multiple GET/POST requests, including one in which the file, “fin,” indicates the data collection process is complete.
 
 ![](https://github.com/Kount/onboarding/blob/master/dc%20faq%20image%202.png?raw=true)
+
+<p>&nbsp;</p>
+
+### NEXT: <a href="Risk-Inquiry-Service">Step 3 - Risk Inquiry Service</a>

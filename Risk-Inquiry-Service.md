@@ -2,7 +2,7 @@
 
 ### Required data
 
-<table>
+<table width="709">
  <tr valign="bottom">
   <td><strong>RIS Required Inquiry Key</strong></td>
   <td><strong>Description</strong></td>

@@ -29,7 +29,7 @@ Data dictionary<br />
 &nbsp;&nbsp;&nbsp;&nbsp;PHP<br />
 &nbsp;&nbsp;&nbsp;&nbsp;Python<br />
 &nbsp;&nbsp;&nbsp;&nbsp;Ruby<br />
-Common error codes<br />
+[Common Error Codes](RIS-Common-Error-Codes)<br />
 Capture/verify RIS response<br />
 FAQs
 

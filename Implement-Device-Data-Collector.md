@@ -125,11 +125,8 @@ autoload. Note - this may be added to different data elements like a div -->
 
 <p>&nbsp;</p>
 
-## Kount Integration Maturity Model
-![Kount Integration Maturity Model](https://github.com/Kount/onboarding/blob/master/kount%20maturity%20model.png)
-
 - Verify
 
 <p>&nbsp;</p>
 
-### NEXT: <a href="Data-Collector-FAQs">Data Collector FAQs</a>
+### NEXT: <a href="Integration-Maturity-Model">Kount Integration Maturity Model</a>

@@ -123,7 +123,11 @@ autoload. Note - this may be added to different data elements like a div -->
 </html>
 ```
 
-- Kount Maturity Model
+<p>&nbsp;</p>
+
+## Kount Integration Maturity Model
+![Kount Integration Maturity Model](https://github.com/Kount/onboarding/blob/master/kount%20maturity%20model.png)
+
 - Verify
 
 ## FAQs

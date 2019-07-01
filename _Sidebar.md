@@ -11,7 +11,7 @@ Verify
 
 <strong>2 - [Implement Device Data Collector](Implement-Device-Data-Collector)</strong><br />
 Web<br />
-Mobile SDKs<br />
+[Mobile SDKs](Data-Collector-Mobile)<br />
 &nbsp;&nbsp;&nbsp;&nbsp;iOS<br />
 &nbsp;&nbsp;&nbsp;&nbsp;Android<br />
 [Kount Maturity Model](Integration-Maturity-Model)<br />

@@ -33,7 +33,7 @@ Data dictionary<br />
 [Capture/verify RIS response](RIS-Response)<br />
 FAQs
 
-<strong>4 - [Implement Restful API](Implement-Restful-API)</strong><br />
+<strong>4 - [Implement RESTful API](Implement-Restful-API)</strong><br />
 Event notification webhook<br />
 RIS API endpoints<br />
 Kount Maturity Model<br />

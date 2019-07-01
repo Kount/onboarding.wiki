@@ -17,6 +17,8 @@ The Create API Key dialog box appears.
 2. **Key Permissions:** Select RIS, API, or both.
 3. **Create API Key:** Click this button to create the key.
 
+![create API key dialog box](https://github.com/Kount/onboarding/blob/master/create%20api%20key%20dialog%20box.png)
+
 > <strong>NOTE:</strong> If the merchant is a Kount Central customer, a third check box for Kount Central will be present under Key Permissions and available to be selected.
 
 <table>

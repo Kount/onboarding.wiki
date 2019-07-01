@@ -81,3 +81,7 @@ Once you have created the API Key in the Agent Web Console, send the custom head
     urlConn.setRequestProperty("X-Kount-Api-Key", getApiKeyData());</td>
 </tr>
 </table>
+
+<p>&nbsp;</p>
+
+### NEXT: <a href="RIS-API-Endpoints">RIS API Endpoints</a>

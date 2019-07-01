@@ -279,12 +279,36 @@ URL: [https://api-sandbox01.kountaccess.com/api/getUniques](https://api-sandbox0
 
 The `/getUniques` endpoint is used to get a list of all `uniq` values (Customer ID), and their Trust State relationships with a specific Device ID.
 
-| **Variable**   | **Description** | **Data Type** | **Required/Optional** | **Length of Field** |
-|:--------------|:---------------|:--------------|:---------------|:--------------|
-| `v` | Service Version | Four digit string reflecting the version | Required<br/> (current version 0430) | 4 |
-| `s` | Session ID | Alpha-numeric string | Only one of these is required: <br/> Session ID or Device ID | 32 |
-| `d` | Device ID (obtained from Data Collection) | Alpha-numeric string | Only one of these is required: <br/> Session ID or Device ID | 32 |
-
+<table>
+<tr valign="bottom">
+<td><strong>Variable</strong></td>
+<td><strong>Description</strong></td>
+<td><strong>Data Type</strong></td>
+<td><strong>Required/Optional</strong></td>
+<td><strong>Length of Field</strong></td>
+</tr>
+<tr valign="top">
+<td><code>v</code></td>
+<td>Service Version</td>
+<td>Four-digit string reflecting the version</td>
+<td>Required (current version 0430)</td>
+<td>4</td>
+</tr>
+<tr valign="top">
+<td><code>s</code></td>
+<td>Session ID</td>
+<td>Alpha-numeric string</td>
+<td>Only one of these is required: Session ID or Device ID</td>
+<td>32</td>
+</tr>
+<tr valign="top">
+<td><code>d</code></td>
+<td>Device ID (obtained from Data Collection)</td>
+<td>Alpha-numeric string</td>
+<td>Only one of these is required: Session ID or Device ID</td>
+<td>32</td>
+</tr>
+</table>
 
 ### `/getUniques` Endpoint - CURL 
 ```

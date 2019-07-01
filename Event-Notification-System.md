@@ -15,3 +15,64 @@ The Create API Key dialog box appears.
 3. **Create API Key:** Click this button to create the key.
 
 > <strong>NOTE:</strong> If the merchant is a Kount Central customer, a third check box for Kount Central will be present under Key Permissions and available to be selected.
+
+<table>
+<tr valign="bottom">
+<td><strong>Field</strong></td>
+<td><strong>Description</strong></td>
+</tr>
+<tr valign="top">
+<td><strong>Name</strong></td>
+<td>The name of the newly created key appears here.</td>
+</tr>
+<tr valign="top">
+<td><strong>Permissions</strong></td>
+<td>The permissions given to the key during creation appear here.</td>
+</tr>
+<tr valign="top">
+<td><strong>Key</strong></td>
+<td>The key value appears here.</td>
+</tr>
+<tr valign="top">
+<td><strong>Created</strong></td>
+<td>The date and time the key was created appears here.</td>
+</tr>
+<tr valign="top">
+<td><strong>Revoke (Gear)</strong></td>
+<td>Click the "gears" and then click Revoke to revoke the key.</td>
+</tr>
+<tr valign="top">
+<td><strong>Create API Key (button)</strong></td>
+<td>Click this button to create a new key. There is no limit on quantity of keys.</td>
+</tr>
+<tr valign="top">
+<td><strong>Success Message</strong></td>
+<td>As with all success messages, click on this green box to close it.</td>
+</tr>
+</table>
+
+Once you have created the API Key in the Agent Web Console, send the custom header request to Kount. The value of the header is the API Key generated in the Agent Web Console. Below are examples:
+
+<table>
+<tr valign="bottom">
+<td><strong>Setting</strong></td>
+<td><strong>Example</strong></td>
+</tr>
+<tr valign="top">
+<td>PHP settings.initial</td>
+<td>$ch = curl_init();<br />
+    curl_setopt($ch, CURLOPT_HTTPHEADER,<br />
+    array("X-Kount-Api-Key: {$this->apiKey}"));</td>
+</tr>
+<tr valign="top">
+<td>.NET App.config</td>
+<td>HttpWebRequest webReq = (HttpWebRequest)WebRequest.Create(this.url);<br />
+    webReq.Headers["X-Kount-Api-Key"] = this.apiKey;</td>
+</tr>
+<tr valign="top">
+<td>Java</td>
+<td>URL url = new URL(this.risServerUrl);<br />
+    HttpsURLConnection urlConn = (HttpsURLConnection) url.openConnection();<br />
+    urlConn.setRequestProperty("X-Kount-Api-Key", getApiKeyData());</td>
+</tr>
+</table>

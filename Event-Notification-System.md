@@ -7,7 +7,10 @@ API Keys are used to track and control permissions to Kount APIs and RIS. Rather
 
 > <strong>NOTE:</strong> For Kount Central customers, an API Key can manage APIs, RIS, and Kount Central permissions.
 
-To open the API Key’s page, click Admin tab, choose API Keys. By default, no API Keys exist when the API Keys page is opened for the first time. To create a key, click the Create API Key button at the lower right of the table.
+To open the API Key’s page, click Admin tab, choose API Keys.<br /> 
+![AWC Admin menu](https://github.com/Kount/onboarding/blob/master/awc_admin%20api%20keys.png)
+
+By default, no API Keys exist when the API Keys page is opened for the first time. To create a key, click the Create API Key button at the lower right of the table.
 The Create API Key dialog box appears.
 
 1. **Key Name:** Give the new key a name.

@@ -35,7 +35,7 @@ Verify<br />
 
 <strong>4 - [Implement RESTful API](Implement-Restful-API)</strong><br />
 Event notification webhook<br />
-RIS API endpoints<br />
+[RIS API Endpoints](RIS-API-Endpoints)<br />
 Kount Maturity Model<br />
 FAQs
 

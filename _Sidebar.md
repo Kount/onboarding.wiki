@@ -23,7 +23,7 @@ Verify<br />
 &nbsp;&nbsp;&nbsp;&nbsp;[Required data](Risk-Inquiry-Service)<br />
 &nbsp;&nbsp;&nbsp;&nbsp;[Optional data](Risk-Inquiry-Service---Optional-Keys)<br />
 &nbsp;&nbsp;&nbsp;&nbsp;[Custom data - up to 500 fields](Risk-Inquiry-Service---User-Defined-Fields)<br />
-Data dictionary<br />
+[Data dictionary](https://github.com/Kount/onboarding/blob/master/kount_data_dictionary_omni_v20190620.xlsx)<br />
 <strong>SDKs</strong><br />
 &nbsp;&nbsp;&nbsp;&nbsp;Java<br />
 &nbsp;&nbsp;&nbsp;&nbsp;PHP<br />

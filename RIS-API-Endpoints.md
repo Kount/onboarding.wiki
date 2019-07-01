@@ -104,26 +104,117 @@ The arrays returned in the response are dependent on the `/info` value (**`i`**)
 
 ### The **`i`** Value Table
 
-> ℹ️  Notice: When adding the values together you can see this is a logical progression of data. For example to obtain both Device Info (**`i` =1**) and Trusted Device (**`i`=8**), use an **`i`** value of **9**. 
+> <strong>NOTE:</strong> When adding the values together you can see this is a logical progression of data. For example to obtain both Device Info (**`i` =1**) and Trusted Device (**`i`=8**), use an **`i`** value of **9**. 
 
 ### **1** *(Device)* + **8** *(Trust)*  = **9** *(both Device and Trust)*
 
-| **`i` Value** | **Device Info** | **Velocity** | **Decision** | **Trusted Device** |
-|:--------------|:---------------|:--------------|:---------------|:--------------|
-| i = 1 | Y |   |   |  |
-| i = 3 | Y | Y |   |  |
-| i = 4 |   |   | Y |  |
-| i = 5 | Y |   | Y |  |
-| i = 6 |   | Y | Y |  |
-| i = 7 | Y | Y | Y |  |
-| i = 8 |   |   |   | Y |
-| i = 9 | Y |   |   | Y |
-| i = 10 |   | Y |   | Y |
-| i = 11 |   |   | Y | Y |
-| i = 12 |   |   | Y | Y |
-| i = 13 | Y |   | Y | Y |
-| i = 14 |   | Y | Y | Y |
-| i = 15 | Y | Y | Y | Y |
+<table>
+<tr valign="bottom">
+<td><strong><code>i</code> Value</strong></td>
+<td><strong>Device Info</strong></td>
+<td><strong>Velocity</strong></td>
+<td><strong>Decision</strong></td>
+<td><strong>Trusted Device</strong></td>
+</tr>
+<tr valign="top">
+<td>i = 1</td>
+<td align="center">Y</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr valign="top">
+<td>i = 3</td>
+<td align="center">Y</td>
+<td align="center">Y</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr valign="top">
+<td>i = 4</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td align="center">Y</td>
+<td>&nbsp;</td>
+</tr>
+<tr valign="top">
+<td>i = 5</td>
+<td align="center">Y</td>
+<td>&nbsp;</td>
+<td align="center">Y</td>
+<td>&nbsp;</td>
+</tr>
+<tr valign="top">
+<td>i = 6</td>
+<td>&nbsp;</td>
+<td align="center">Y</td>
+<td align="center">Y</td>
+<td>&nbsp;</td>
+</tr>
+<tr valign="top">
+<td>i = 7</td>
+<td align="center">Y</td>
+<td align="center">Y</td>
+<td align="center">Y</td>
+<td>&nbsp;</td>
+</tr>
+<tr valign="top">
+<td>i = 8</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td align="center">Y</td>
+</tr>
+<tr valign="top">
+<td>i = 9</td>
+<td align="center">Y</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td align="center">Y</td>
+</tr>
+<tr valign="top">
+<td>i = 10</td>
+<td>&nbsp;</td>
+<td align="center">Y</td>
+<td>&nbsp;</td>
+<td align="center">Y</td>
+</tr>
+<tr valign="top">
+<td>i = 11</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td align="center">Y</td>
+<td align="center">Y</td>
+</tr>
+<tr valign="top">
+<td>i = 12</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td align="center">Y</td>
+<td align="center">Y</td>
+</tr>
+<tr valign="top">
+<td>i = 13</td>
+<td align="center">Y</td>
+<td>&nbsp;</td>
+<td align="center">Y</td>
+<td align="center">Y</td>
+</tr>
+<tr valign="top">
+<td>i = 14</td>
+<td>&nbsp;</td>
+<td align="center">Y</td>
+<td align="center">Y</td>
+<td align="center">Y</td>
+</tr>
+<tr valign="top">
+<td>i = 15</td>
+<td align="center">Y</td>
+<td align="center">Y</td>
+<td align="center">Y</td>
+<td align="center">Y</td>
+</tr>
+</table>
 
 ### `/info` Endpoint - CURL 
 ```

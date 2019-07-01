@@ -34,7 +34,7 @@ Verify<br />
 [FAQs](Risk-Inquiry-Service-FAQs)
 
 <strong>4 - [Implement RESTful API](Implement-Restful-API)</strong><br />
-Event notification webhook<br />
+[Event Notification System](Event-Notification-System)<br />
 [RIS API Endpoints](RIS-API-Endpoints)<br />
 Kount Maturity Model<br />
 FAQs

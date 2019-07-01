@@ -12,8 +12,8 @@ Verify
 <strong>2 - [Implement Device Data Collector](Implement-Device-Data-Collector)</strong><br />
 Web<br />
 [Mobile SDKs](Data-Collector-Mobile)<br />
-&nbsp;&nbsp;&nbsp;&nbsp;iOS<br />
-&nbsp;&nbsp;&nbsp;&nbsp;Android<br />
+&nbsp;&nbsp;&nbsp;&nbsp;[iOS](http://kount.github.io/mobile-client/ios.html)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;[Android](http://kount.github.io/mobile-client/android.html)<br />
 [Kount Maturity Model](Integration-Maturity-Model)<br />
 Verify<br />
 [FAQs](Data-Collector-FAQs)<br />

@@ -25,10 +25,10 @@ Verify<br />
 &nbsp;&nbsp;&nbsp;&nbsp;[Custom data - up to 500 fields](Risk-Inquiry-Service---User-Defined-Fields)<br />
 [Data dictionary](https://github.com/Kount/onboarding/blob/master/kount_data_dictionary_omni_v20190620.xlsx)<br />
 <strong>SDKs</strong><br />
-&nbsp;&nbsp;&nbsp;&nbsp;Java<br />
-&nbsp;&nbsp;&nbsp;&nbsp;PHP<br />
-&nbsp;&nbsp;&nbsp;&nbsp;Python<br />
-&nbsp;&nbsp;&nbsp;&nbsp;Ruby<br />
+&nbsp;&nbsp;&nbsp;&nbsp;[Java](http://kount.github.io/ris-sdk/java.html)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;[PHP](http://kount.github.io/ris-sdk/php.html)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;[Python](http://kount.github.io/ris-sdk/python.html)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;[Ruby](https://github.com/Kount/ris-clients/tree/master/Ruby)<br />
 [Common Error Codes](RIS-Common-Error-Codes)<br />
 [Capture/verify RIS response](RIS-Response)<br />
 [FAQs](Risk-Inquiry-Service-FAQ)

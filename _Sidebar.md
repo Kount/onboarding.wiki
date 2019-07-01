@@ -10,7 +10,7 @@ Form<br />
 Verify
 
 <strong>2 - [Implement Device Data Collector](Implement-Device-Data-Collector)</strong><br />
-Web<br />
+[Web](Data-Collector-Web)<br />
 [Mobile SDKs](Data-Collector-Mobile)<br />
 &nbsp;&nbsp;&nbsp;&nbsp;[iOS](http://kount.github.io/mobile-client/ios.html)<br />
 &nbsp;&nbsp;&nbsp;&nbsp;[Android](http://kount.github.io/mobile-client/android.html)<br />

@@ -30,7 +30,7 @@ Data dictionary<br />
 &nbsp;&nbsp;&nbsp;&nbsp;Python<br />
 &nbsp;&nbsp;&nbsp;&nbsp;Ruby<br />
 [Common Error Codes](RIS-Common-Error-Codes)<br />
-Capture/verify RIS response<br />
+[Capture/verify RIS response](RIS-Response)<br />
 FAQs
 
 <strong>4 - [Implement Restful API](Implement-Restful-API)</strong><br />

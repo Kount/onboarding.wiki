@@ -331,15 +331,52 @@ URL: [https://api-sandbox01.kountaccess.com/api/devicetrustbysession](https://ap
 The `/devicetrustbysession` endpoint is used to set the trust state for the Device ID associated with a Session ID.
  > **A DEVICE COLLECTION MUST HAVE RUN USING THE SAME SESSION ID PRIOR TO MAKING THIS CALL IN THE PAST 6 DAYS.**
 
-| **Variable**   | **Description** | **Data Type** | **Required/Optional** | **Length of Field** |
-|:--------------|:---------------|:--------------|:---------------|:--------------|
-| `v` | Service Version | Four digit string reflecting the version | Required<br/> (current version 0430) | 4 |
-| `s` | Session ID | Alpha-numeric string | Required | 32 |
-| `uniq` | Customer Identifier | Alpha-numeric string | Required Only: <br/> i = 8-15 | 1 - 32 |
-| `ts` | Trust State assigned to a Device ID | 1 of 3 values:<br/> <ul><li>not_trusted (default)</li><li>trusted</li><li>banned</li></ul> | Required Only:<br/>i= 2-7, 10-15 | <ul><li>not_trusted (default)</li><li>trusted</li><li>banned</li></ul> |
+<table>
+<tr valign="bottom">
+<td><strong>Variable</strong></td>
+<td><strong>Description</strong></td>
+<td><strong>Data Type</strong></td>
+<td><strong>Required/Optional</strong></td>
+<td><strong>Length of Field</strong></td>
+</tr>
+<tr valign="top">
+<td><code>v</code></td>
+<td>Service Version</td>
+<td>Four-digit string reflecting the version</td>
+<td>Required (current version 0430)</td>
+<td>4</td>
+</tr>
+<tr valign="top">
+<td><code>s</code></td>
+<td>Session ID</td>
+<td>Alpha-numeric string</td>
+<td>Required</td>
+<td>32</td>
+</tr>
+<tr valign="top">
+<td><code>uniq</code></td>
+<td>Customer Identifier</td>
+<td>Alpha-numeric string</td>
+<td>Required only: i = 8-15</td>
+<td>1-32</td>
+</tr>
+<tr valign="top">
+<td><code>ts</code></td>
+<td>Trust State assigned to a Device ID</td>
+<td>1 of 3 values:
+    <ul><li>not_trusted (default)</li>
+        <li>trusted</li>
+        <li>banned</li>
+    </ul></td>
+<td>Required only: i = 2-7, 10-15</td>
+<td><ul><li>not_trusted (default)</li>
+        <li>trusted</li>
+        <li>banned</li>
+    </ul></td>
+</tr>
+</table>
 
-> **Note: `not_trusted` state removes the trust state relationship with the Device ID and `uniq` from the database.
-
+> <strong>NOTE:</strong> `not_trusted` state removes the trust state relationship with the Device ID and `uniq` from the database.
 
 ### `/deviceTrustBySession` - CURL 
 ```
@@ -359,13 +396,50 @@ URL: [https://api-sandbox01.kountaccess.com/api/devicetrustbydevice](https://api
 
 The `/devicetrustbydevice` endpoint is used to set the trust state for the Device ID when the merchant knows the Device ID. This can be used when there is no associated session (or no known associated session) for a device but the Device ID is known.
 
-| **Variable**   | **Description** | **Data Type** | **Required/Optional** | **Length of Field** |
-|:--------------|:---------------|:--------------|:---------------|:--------------|
-| `v` | Service Version | Four digit string reflecting the version | Required | 0430 |
-| `s` | Session ID | Alpha-numeric string | Required | 32 character string |
-| `d` | Device ID <br/> (obtained from Data Collection) | Alpha-numeric string | Required | 32 character string |
-| `ts` | Trust State assigned to a Device ID | 1 of 3 values:<ul><li>not_trusted (default)</li><li>trusted</li><li>banned</li></ul> | Required Only: <br/> i= 2-7, 10-15 | <ul><li>not_trusted (default)</li><li>trusted</li><li>banned</li></ul> |
-
+<table>
+<tr valign="bottom">
+<td><strong>Variable</strong></td>
+<td><strong>Description</strong></td>
+<td><strong>Data Type</strong></td>
+<td><strong>Required/Optional</strong></td>
+<td><strong>Length of Field</strong></td>
+</tr>
+<tr valign="top">
+<td><code>v</code></td>
+<td>Service Version</td>
+<td>Four-digit string reflecting the version</td>
+<td>Required (current version 0430)</td>
+<td>4</td>
+</tr>
+<tr valign="top">
+<td><code>s</code></td>
+<td>Session ID</td>
+<td>Alpha-numeric string</td>
+<td>Required</td>
+<td>32</td>
+</tr>
+<tr valign="top">
+<td><code>d</code></td>
+<td>Device ID (obtained from Data Collection)</td>
+<td>Alpha-numeric string</td>
+<td>Required</td>
+<td>32</td>
+</tr>
+<tr valign="top">
+<td><code>ts</code></td>
+<td>Trust State assigned to a Device ID</td>
+<td>1 of 3 values:
+    <ul><li>not_trusted (default)</li>
+        <li>trusted</li>
+        <li>banned</li>
+    </ul></td>
+<td>Required only: i = 2-7, 10-15</td>
+<td><ul><li>not_trusted (default)</li>
+        <li>trusted</li>
+        <li>banned</li>
+    </ul></td>
+</tr>
+</table>
 
 ### `/deviceTrustByDevice` - CURL
  

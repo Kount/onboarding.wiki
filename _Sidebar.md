@@ -36,9 +36,9 @@ Verify<br />
 <strong>4 - [Implement RESTful API](Implement-Restful-API)</strong><br />
 [Event Notification System](Event-Notification-System)<br />
 [RIS API Endpoints](RIS-API-Endpoints)<br />
-Kount Maturity Model<br />
+[Kount Maturity Model](Integration-Maturity-Model)<br />
 FAQs
 
 <strong>5 - [Certification](Certification)</strong><br />
 Request production certification<br />
-Kount Maturity Model
+[Kount Maturity Model](Integration-Maturity-Model)

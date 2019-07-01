@@ -31,7 +31,7 @@ Verify<br />
 &nbsp;&nbsp;&nbsp;&nbsp;[Ruby](https://github.com/Kount/ris-clients/tree/master/Ruby)<br />
 [Common Error Codes](RIS-Common-Error-Codes)<br />
 [Capture/verify RIS response](RIS-Response)<br />
-[FAQs](Risk-Inquiry-Service-FAQ)
+[FAQs](Risk-Inquiry-Service-FAQs)
 
 <strong>4 - [Implement RESTful API](Implement-Restful-API)</strong><br />
 Event notification webhook<br />

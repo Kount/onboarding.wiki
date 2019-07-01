@@ -1,15 +1,38 @@
 ## API Access Endpoints
 
-| **API Endpoint**   | **Description**                      | **Type of Request** |
-|:-------------------|:-------------------------------------|:-----------------|
-| `/info` | An endpoint to retrieve various Kount Access information | POST |
-| `/getdevices` | An endpoint that returns all stored Device IDs and trust relationships for the identified UNIQ (business userID) | GET |
-| `/getuniques` | An endpoint that returns all stored UNIQ (business userID) and trust relationships for the identified Device ID | GET |
-| `/devicetrustbysession` | An endpoint that sets the trust state for the Device ID associated with the SessionID and the identified UNIQ (business userID) | POST |
-| `/devicetrustbydevice` | An endpoint that sets the trust state for the Device ID and the identified UNIQ (business userID) | POST |
-
-<br/>
-<br/>
+<table>
+<tr valign="bottom">
+<td><strong>API Endpoint</strong></td>
+<td><strong>Description</strong></td>
+<td><strong>Type of Request</strong></td>
+</tr>
+<tr valign="top">
+<td><code>/info</code></td>
+<td>An endpoint to retrieve various Kount Access information</td>
+<td>POST</td>
+</tr>
+<tr valign="top">
+<td><code>/getdevices</code></td>
+<td>An endpoint that returns all stored Device IDs and trust relationships for the identified UNIQ (business userID)</td>
+<td>GET</td>
+</tr>
+<tr valign="top">
+<td><code>/getuniques</code></td>
+<td>An endpoint that returns all stored UNIQ (business userID) and trust relationships for the identified Device</td>
+<td>GET</td>
+</tr>
+<tr valign="top">
+<td><code>/devicetrustbysession</code></td>
+<td>An endpoint that sets the trust state for the Device ID associated with the SessionID and the identified UNIQ (business userID)</td>
+<td>POST</td>
+</tr>
+<tr valign="top">
+<td><code>/devicetrustbydevice</code></td>
+<td>An endpoint that sets the trust state for the Device ID and the identified UNIQ (business userID)</td>
+<td>POST</td>
+</tr>
+</table>
+<p>&nbsp;</p>
 
 ## `/info` Endpoint
  URL: [http://api-sandbox01.kountaccess.com/api/info](http://api-sandbox01.kountaccess.com/api/info)
@@ -20,15 +43,64 @@ The arrays returned in the response are dependent on the `/info` value (**`i`**)
 
 ### Required & Optional values for the `/info` Endpoint
 
-| **Variable**   | **Description** | **Data Type** | **Required/Optional** | **Length of Field** |
-|:--------------|:---------------|:--------------|:---------------|:--------------|
-|`i` | The set of data elements in request <br/> See table below for index of “i” values. | Exact integer value from 1 to 15 | Required | 1 -15 |
-|`v` | Service Version | Four digit string reflecting the version | Required<br/> (current version 0430) | 4 |
-|`s` | Session ID | Alpha-numeric string | Required | 32 |
-|`uniq` | Customer Identifier | Alpha-numeric string | Required Only:<br/> i = 8-15 | 1 - 32 |
-|`ph` | Password Hash | Alpha-numeric string | Required Only:<br/> i= 2-7, 10-15 | 32 or 64 |
-|`uh` | User Hash | Alpha-numeric string | Required Only:<br/> i= 2-7, 10-15 | 32 or 64 |
-|`ah` | Account Hash | Alpha-numeric string | Required Only:<br/> i= 2-7, 10-15 | 32 or 64 |
+<table>
+<tr valign="bottom">
+<td><strong>Variable</strong></td>
+<td><strong>Description</strong></td>
+<td><strong>Data Type</strong></td>
+<td><strong>Required/Optional</td>
+<td><strong>Length of Field</td>
+</tr>
+<tr valign="top">
+<td><code>i</code></td>
+<td>The set of data elements in request</td>
+<td>Exact integer value from 1 to 15</td>
+<td>Required</td>
+<td>1-15</td>
+</tr>
+<tr valign="top">
+<td><code>v</code></td>
+<td>Service Version</td>
+<td>Four-digit string reflecting the version</td>
+<td>Required (current version 0430)</td>
+<td>4</td>
+</tr>
+<tr valign="top">
+<td><code>s</code></td>
+<td>Session ID</td>
+<td>Alpha-numeric string</td>
+<td>Required</td>
+<td>32</td>
+</tr>
+<tr valign="top">
+<td><code>uniq</code></td>
+<td>Customer Identifier</td>
+<td>Alpha-numeric string</td>
+<td>Required only: i = 8-15</td>
+<td>1-32</td>
+</tr>
+<tr valign="top">
+<td><code>ph</code></td>
+<td>Password Hash</td>
+<td>Alpha-numeric string</td>
+<td>Required only: i = 2-7, 10-15</td>
+<td>32 or 64</td>
+</tr>
+<tr valign="top">
+<td><code>uh</code></td>
+<td>User Hash</td>
+<td>Alpha-numeric string</td>
+<td>Required only: i = 2-7, 10-15</td>
+<td>32 or 64</td>
+</tr>
+<tr valign="top">
+<td><code>ah</code></td>
+<td>Account Hash</td>
+<td>Alpha-numeric string</td>
+<td>Required only: i = 2-7, 10-15</td>
+<td>32 or 64</td>
+</tr>
+</table>
 
 ### The **`i`** Value Table
 

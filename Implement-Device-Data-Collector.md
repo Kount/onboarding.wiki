@@ -26,4 +26,4 @@ The Session ID is the unique identifier for the collection event and is specific
 
 <p>&nbsp;</p>
 
-### NEXT: <a href="Integration-Maturity-Model">Kount Integration Maturity Model</a>
+### NEXT: <a href="Data-Collector-Web">Web Clients or Browser</a>

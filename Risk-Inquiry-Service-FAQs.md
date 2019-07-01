@@ -10,3 +10,7 @@ On the initial RIS inquiry call (MODE=Q), specify the payment type as PayPal (PT
 
 <strong>Q: Why am I not seeing any log files in the path I specified?</strong><br />
 Check your configuration file and make sure the logger is set to the desired logging level.
+
+<p>&nbsp;</p>
+
+### NEXT: <a href="Implement-Restful-API">Implement RESTful API</a>
